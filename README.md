@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://evangel-yoshiya-portfolio.vercel.app/"><img src="https://img.shields.io/badge/VIEW_MY_PORTFOLIO-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" alt="View Evangel Yoshiya's portfolio" /></a>
+  <a href="https://evangel-yoshiya-portfolio-v2.vercel.app/"><img src="https://img.shields.io/badge/VIEW_MY_PORTFOLIO-58a6ff?style=for-the-badge&logo=vercel&logoColor=white" alt="View Evangel Yoshiya's portfolio" /></a>
 </p>
 
 ## Hello, I'm Yoshi.
